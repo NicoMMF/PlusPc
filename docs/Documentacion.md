@@ -3,7 +3,7 @@
 ### 1. [Base de datos](#id1)
 ### 2. [Segundo apartado](#id2)
 ***
-# Base de datos <a name="id1"> </a>
+# <div id="id1">Base de datos</div>
 ***
 # Diseño de las Tablas de la Base de Datos de PlusPc
 
@@ -93,10 +93,17 @@ Este apartado cumple directamente uno de los requisitos mínimos del proyecto:
 - Relación **1:n** entre Category y Products (una categoría tiene muchos productos).
 - Relación **n:n** entre Order y Product, usando la tabla `order_items` con columnas extras (`quantity`, `unit_price` y `subtotal`), tal como pedía el enunciado.
 
+## Factories y seeders para datos de prueba
+
+Con la base de datos migrada y las relaciones definidas, el siguiente paso fue llenar la BD con datos fake para poder probar el catálogo desde ya. Esto era clave para ver productos y categorías en acción sin meter todo a mano, y también prepara el terreno para tests con Pest más adelante.
+
+Decidí usar **factories** para generar datos realistas y un seeder principal para controlar el proceso. Las categorías son fijas (10 típicas de tienda PC), así que las creé manualmente con `firstOrCreate` para evitar duplicates. Los productos (100) se asignan a categorías existentes random.
+
 ## Recursos:
 1. (Tipos de columnas)https://laravel.com/docs/12.x/migrations#available-column-types
 2. (Migraciones)https://aprendible.com/lecciones/que-son-y-como-funcionan-las-migraciones-en-laravel-11
 3. (Relaciones)https://www.youtube.com/watch?v=xIfd6GjT0YA , https://laravel.com/docs/11.x/eloquent-relationships
-4. 4(Scopes)https://www.youtube.com/watch?v=XCC6oayl7tA
-# Segundo apartado<a name="id2"></a>
+4. (Scopes)https://www.youtube.com/watch?v=XCC6oayl7tA
+5. (Uso de Factory para test)https://www.youtube.com/watch?v=mbnB-r-1Cyc
+# <div id="id2">Segundo apartado</div> 
 Texto del segundo apartado
