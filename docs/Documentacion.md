@@ -85,9 +85,18 @@
 
 **Rol en la app**: Relación n:n con columnas extras.
 
+## Modelos y relaciones Eloquent
+
+Una vez que la base de datos estaba migrada y las tablas creadas correctamente, el siguiente paso natural fue definir las relaciones en los modelos con Eloquent. Esto era clave porque sin ellas la BD es solo un conjunto de tablas aisladas, pero con las relaciones todo empieza a "hablar" entre sí y podemos consultar datos de forma cómoda y eficiente.
+
+Este apartado cumple directamente uno de los requisitos mínimos del proyecto:
+- Relación **1:n** entre Category y Products (una categoría tiene muchos productos).
+- Relación **n:n** entre Order y Product, usando la tabla `order_items` con columnas extras (`quantity`, `unit_price` y `subtotal`), tal como pedía el enunciado.
+
 ## Recursos:
 1. (Tipos de columnas)https://laravel.com/docs/12.x/migrations#available-column-types
 2. (Migraciones)https://aprendible.com/lecciones/que-son-y-como-funcionan-las-migraciones-en-laravel-11
-3. (Relaciones)https://www.youtube.com/watch?v=xIfd6GjT0YA
+3. (Relaciones)https://www.youtube.com/watch?v=xIfd6GjT0YA , https://laravel.com/docs/11.x/eloquent-relationships
+4. 4(Scopes)https://www.youtube.com/watch?v=XCC6oayl7tA
 # Segundo apartado<a name="id2"></a>
 Texto del segundo apartado
